@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/cat \"$CLAUDE_PROJECT_DIR/.claude/hooks/autonomy-directive.json\""
+          }
+        ]
+      }
+    ]
+  }
+}
